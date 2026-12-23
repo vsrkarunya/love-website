@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Love You</title>
+<style>
+body{margin:0;background:#0f0f0f;display:flex;justify-content:center;align-items:center;min-height:100vh;flex-direction:column;font-family:Arial;overflow:hidden}
+h2{color:white;margin-bottom:5px}
+p{color:#ff5e8a;margin-top:0}
+.heart{font-size:10px;line-height:10px;text-align:center;color:#ff2e63;white-space:pre;font-weight:bold;text-shadow:0 0 8px #ff2e63;animation:beat 1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+button{background:#ff2e63;color:white;border:none;padding:12px 25px;border-radius:30px;font-size:16px;margin-top:15px}
+</style>
+</head>
+<body>
+<h2>For You ❤️</h2>
+<p>Tap the heart</p>
+<div class="heart" id="heart"></div>
+<button onclick="alert('I Love Youuuu ❤️')">Click Me</button>
+<script>
+// Heart shape using I Love You text
+let rows = [
+"  I LOVE YOU  I LOVE YOU  ",
+" I LOVE YOU I LOVE YOU I ",
+"ILOVE YOU I LOVE YOU ILOV",
+"ILOVE YOU I LOVE YOU ILOV",
+"ILOVE YOU I LOVE YOU ILOV",
+" ILOVE YOU I LOVE YOU IL ",
+"  ILOVE YOU I LOVE YOU I ",
+"   ILOVE YOU I LOVE YOU  ",
+"    ILOVE YOU I LOVE YOU ",
+"     ILOVE YOU I LOVE U  ",
+"      ILOVE YOU I LOV    ",
+"       ILOVE YOU I L     ",
+"        ILOVE YOU I      ",
+"         ILOVE YOU       ",
+"          ILOVE Y        ",
+"           ILOVE         ",
+"            ILO          ",
+"             I           ",
+];
+document.getElementById('heart').innerText = rows.join('\n');
+</script>
+</body>
+</html>
